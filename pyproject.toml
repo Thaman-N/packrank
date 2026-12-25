@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "packrank"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "safetensors>=0.4",
+    "torch>=2.2",
+    "triton>=2.2",
+]
+
+[project.optional-dependencies]
+bench = [
+    "datasets>=2.18",
+    "faiss-cpu>=1.8",
+    "huggingface-hub>=0.22",
+    "ranx>=0.3.16",
+    "transformers>=4.40",
+    "pylate",
+]
+
+[tool.setuptools.packages.find]
+include = ["packrank*"]

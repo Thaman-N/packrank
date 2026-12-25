@@ -1,0 +1,19 @@
+{
+  "method": "native",
+  "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "torch": "2.11.0+cu130",
+  "corpus_copies": 1,
+  "tokens": 1191618,
+  "queries": 16,
+  "top_k": 512,
+  "measured_passes": 3,
+  "embedding_bytes": 305054208,
+  "index_bytes": 82928,
+  "resident_allocated_bytes": 306822656,
+  "peak_allocated_bytes": 346673152,
+  "extra_peak_bytes": 39850496,
+  "peak_reserved_bytes": 406847488,
+  "repeat_score_max_abs_difference": 0.0,
+  "scope": "resident corpus plus per-request preparation/scoring; native includes padding, INT4 stays packed",
+  "timing": "not measured"
+}

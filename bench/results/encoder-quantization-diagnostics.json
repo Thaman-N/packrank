@@ -1,0 +1,24 @@
+{
+  "gte": {
+    "sample": "first 32768 corpus tokens",
+    "mean_l2_norm": 1.0,
+    "relative_l2_error_mean": 0.10733551532030106,
+    "relative_l2_error_p95": 0.1267174631357193,
+    "zero_code_fraction": 0.1313188076019287,
+    "mean_row_max_abs": 0.23134952783584595,
+    "top_mean_squared_coordinate": 63,
+    "largest_coordinate_energy_fraction": 0.04779079928994179,
+    "mean_pair_dot_adjacent_rows": 0.9360978603363037
+  },
+  "perplexity": {
+    "sample": "first 32768 corpus tokens",
+    "mean_l2_norm": 1.0000464916229248,
+    "relative_l2_error_mean": 0.1016659289598465,
+    "relative_l2_error_p95": 0.11208579689264297,
+    "zero_code_fraction": 0.10332894325256348,
+    "mean_row_max_abs": 0.21683120727539062,
+    "top_mean_squared_coordinate": 26,
+    "largest_coordinate_energy_fraction": 0.04582308605313301,
+    "mean_pair_dot_adjacent_rows": 0.9884839057922363
+  }
+}

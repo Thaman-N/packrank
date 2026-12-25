@@ -1,0 +1,26 @@
+[
+  {
+    "query_tokens": 12,
+    "registers": 94,
+    "spills": 0,
+    "shared_memory_bytes": 16896
+  },
+  {
+    "query_tokens": 35,
+    "registers": 144,
+    "spills": 0,
+    "shared_memory_bytes": 16896
+  },
+  {
+    "query_tokens": 48,
+    "registers": 144,
+    "spills": 0,
+    "shared_memory_bytes": 16896
+  },
+  {
+    "query_tokens": 128,
+    "registers": 142,
+    "spills": 0,
+    "shared_memory_bytes": 16896
+  }
+]

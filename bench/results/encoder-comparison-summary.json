@@ -1,0 +1,171 @@
+{
+  "status": "complete: both models encoded, packed and evaluated at K=32/100/512",
+  "dataset": "SciFact",
+  "queries": 300,
+  "documents": 5183,
+  "candidate_verification": "identical baseline metadata/stage-one symlinks; recomputed candidates equal for all directories",
+  "candidate_ids_shape": [
+    300,
+    512
+  ],
+  "candidate_ids_sha256_int64_little_endian": "1acd8060ea4b59faaf2f10ba42c35a9e411300095b5f6f1efb6d3ac186690457",
+  "bootstrap": "5000 paired resamples by sorted query ID, RNG seed 42; intervals do not adjust for multiple comparisons",
+  "baseline_storage": {
+    "fp16_embedding_bytes": 305054208,
+    "int4_embedding_bytes": 78646788,
+    "document_index_bytes": 82928,
+    "fp16_file_bytes": 305137296,
+    "int4_file_bytes": 78729996
+  },
+  "comparisons": [
+    {
+      "top_k": 32,
+      "model": "perplexity",
+      "method": "fp32",
+      "ndcg@10": 0.7357929501153957,
+      "delta_vs_gte_fp16": -0.012510810710509093,
+      "bootstrap_95pct": [
+        -0.03649676823357787,
+        0.011501219333653789
+      ]
+    },
+    {
+      "top_k": 32,
+      "model": "perplexity",
+      "method": "int4",
+      "ndcg@10": 0.5193488645141313,
+      "delta_vs_gte_fp16": -0.22895489631177338,
+      "bootstrap_95pct": [
+        -0.26874438351924473,
+        -0.18830072836513614
+      ]
+    },
+    {
+      "top_k": 100,
+      "model": "perplexity",
+      "method": "fp32",
+      "ndcg@10": 0.7256237033727387,
+      "delta_vs_gte_fp16": -0.024909891629033887,
+      "bootstrap_95pct": [
+        -0.05105677683762776,
+        0.0019699135116512524
+      ]
+    },
+    {
+      "top_k": 100,
+      "model": "perplexity",
+      "method": "int4",
+      "ndcg@10": 0.3801425163087221,
+      "delta_vs_gte_fp16": -0.3703910786930505,
+      "bootstrap_95pct": [
+        -0.41340951414629346,
+        -0.3266091240398232
+      ]
+    },
+    {
+      "top_k": 512,
+      "model": "perplexity",
+      "method": "fp32",
+      "ndcg@10": 0.7301372098530681,
+      "delta_vs_gte_fp16": -0.03209628591858107,
+      "bootstrap_95pct": [
+        -0.06025188958744399,
+        -0.00378398067538833
+      ]
+    },
+    {
+      "top_k": 512,
+      "model": "perplexity",
+      "method": "int4",
+      "ndcg@10": 0.23305852221115675,
+      "delta_vs_gte_fp16": -0.5291749735604924,
+      "bootstrap_95pct": [
+        -0.5728350002105096,
+        -0.48428339250927543
+      ]
+    },
+    {
+      "top_k": 32,
+      "model": "jina",
+      "method": "fp32",
+      "ndcg@10": 0.7595353793336664,
+      "delta_vs_gte_fp16": 0.011231618507761705,
+      "bootstrap_95pct": [
+        -0.012221003185191563,
+        0.03570767578161964
+      ]
+    },
+    {
+      "top_k": 32,
+      "model": "jina",
+      "method": "int4",
+      "ndcg@10": 0.7622524309388918,
+      "delta_vs_gte_fp16": 0.013948670112987083,
+      "bootstrap_95pct": [
+        -0.00912603534574796,
+        0.037870008910797254
+      ]
+    },
+    {
+      "top_k": 100,
+      "model": "jina",
+      "method": "fp32",
+      "ndcg@10": 0.7634199093945807,
+      "delta_vs_gte_fp16": 0.01288631439280814,
+      "bootstrap_95pct": [
+        -0.01124915594041852,
+        0.03729785218639359
+      ]
+    },
+    {
+      "top_k": 100,
+      "model": "jina",
+      "method": "int4",
+      "ndcg@10": 0.765581223324017,
+      "delta_vs_gte_fp16": 0.015047628322244383,
+      "bootstrap_95pct": [
+        -0.00890203369206336,
+        0.039794752407816804
+      ]
+    },
+    {
+      "top_k": 512,
+      "model": "jina",
+      "method": "fp32",
+      "ndcg@10": 0.7708321095988504,
+      "delta_vs_gte_fp16": 0.008598613827201177,
+      "bootstrap_95pct": [
+        -0.01586564281546195,
+        0.0340577894294148
+      ]
+    },
+    {
+      "top_k": 512,
+      "model": "jina",
+      "method": "int4",
+      "ndcg@10": 0.7721961135271338,
+      "delta_vs_gte_fp16": 0.009962617755484706,
+      "bootstrap_95pct": [
+        -0.014316038510213328,
+        0.03496699690729083
+      ]
+    }
+  ],
+  "perplexity_storage": {
+    "fp16_embedding_bytes": 386511360,
+    "int4_embedding_bytes": 99647460,
+    "document_index_bytes": 82928,
+    "fp16_file_bytes": 386594448,
+    "int4_file_bytes": 99730668
+  },
+  "perplexity_tokens": 1509810,
+  "jina_storage": {
+    "fp16_embedding_bytes": 423111680,
+    "int4_embedding_bytes": 109083480,
+    "document_index_bytes": 82928,
+    "fp16_file_bytes": 423194768,
+    "int4_file_bytes": 109166688
+  },
+  "jina_tokens": 1652780,
+  "jina_int4_vs_gte_fp16_payload_reduction_percent": 64.24128002849908
+}
