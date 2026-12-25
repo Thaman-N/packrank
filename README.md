@@ -66,4 +66,4 @@ The 71-test suite covers packing, malformed indexes, ragged and empty inputs, ti
 
 ## Attribution
 
-The native FP16 baseline uses [Flash-MaxSim](https://github.com/roipony/flash-maxsim); the packed kernel adapts its MaxSim computation. Source revision and attribution are recorded in `packrank/kernel.py`. The upstream Apache-2.0 license is included in [licenses/Apache-2.0.txt](licenses/Apache-2.0.txt).
+The native FP16 baseline uses [Flash-MaxSim](https://github.com/roipony/flash-maxsim); the packed kernel adapts its MaxSim computation. Source revision and attribution are recorded in `packrank/kernel.py`.
