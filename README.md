@@ -49,7 +49,6 @@ FP16 denotes stored vectors; unquantized PyTorch and native scoring produce iden
 
 Jina results use its 128-dimensional multi-vector output. Its checkpoint is restricted to noncommercial research/evaluation. No end-to-end serving-memory or latency advantage is claimed.
 
-Full methodology, confidence intervals, and raw metrics: [encoder comparison](bench/results/encoder-comparison.md) and [INT4 evaluation](bench/results/int4-evaluation.md).
 
 ## Evaluation and tests
 
